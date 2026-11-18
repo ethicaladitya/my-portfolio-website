@@ -45,6 +45,7 @@ export default function Speaking() {
     <main id="main">
       <section className="hero section-shell speaker-hero" aria-labelledby="speaking-title">
         <div className="hero-copy"><p className="eyebrow"><span className="status-dot" /> Available for WordCamps, DevFests, meetups & conferences</p><h1 id="speaking-title">Invite Aditya Shah<br /><span>to speak.</span></h1><p className="hero-lede">I love helping people, and a stage is one of the best places to do it. {s.summary}</p><p className="hero-summary">11 years of speaking · 50,000+ people reached · WordCamp speaker since 2019 · Build with AI by Google & Hack2Skill · College and campus sessions · Community organizer since 2015 · Based in Bhopal, India; in person or online.</p><div className="hero-actions"><a className="button button-primary" href={invite}>Send a speaking invitation <Arrow /></a><a className="text-link" href="#talks">See talks I can bring <Arrow /></a></div><p className="invite-email">Or write directly to <a href={`mailto:${data.meta.email}`}>{data.meta.email}</a></p></div>
+        <figure className="speaker-photo"><picture><source srcSet="/images/aditya-shah-wordcamp-bhopal-2025.webp" type="image/webp" /><img src="/images/aditya-shah-wordcamp-bhopal-2025.jpg" alt="Aditya Shah smiling at the podium on stage at WordCamp Bhopal 2025" width={800} height={1000} /></picture><figcaption>On stage · WordCamp Bhopal 2025</figcaption></figure>
       </section>
 
       <section className="proof-strip" aria-label="Speaking and community proof points"><div className="section-shell proof-grid proof-grid-3">
@@ -74,8 +75,9 @@ export default function Speaking() {
       </div></section>
 
       <section className="section section-shell" id="bio">
-        <header className="section-intro split-intro"><div><p className="eyebrow">Speaker kit</p><h2>Bio, ready<br />to paste.</h2></div><p>Use either version on your event site, schedule, or social posts. For a headshot or slide format, just ask in the invitation.</p></header>
+        <header className="section-intro split-intro"><div><p className="eyebrow">Speaker kit</p><h2>Bio, ready<br />to paste.</h2></div><p>Use either version on your event site, schedule, or social posts, with the photos below. For a slide format, just ask in the invitation.</p></header>
         <div className="speaker-bios"><article><p className="eyebrow">Short bio · {s.bio.short.split(" ").length} words</p><p>{s.bio.short}</p></article><article><p className="eyebrow">Long bio · {s.bio.long.split(" ").length} words</p><p>{s.bio.long}</p></article></div>
+        <div className="speaker-downloads"><a className="text-link" href="/images/aditya-shah-headshot.jpg" download>Download headshot · square JPG <Arrow /></a><a className="text-link" href="/images/aditya-shah-on-stage.jpg" download>Download stage photo · landscape JPG <Arrow /></a></div>
       </section>
 
       <section className="section section-shell" id="faq">
