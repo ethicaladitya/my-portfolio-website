@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg" },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: [{ media: "(prefers-color-scheme: dark)", color: "#080f1c" }, { media: "(prefers-color-scheme: light)", color: "#f6f4ef" }] };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: [{ media: "(prefers-color-scheme: dark)", color: "#211512" }, { media: "(prefers-color-scheme: light)", color: "#fff6e9" }] };
 
 const structuredData = {
   "@context": "https://schema.org",

@@ -1,5 +1,4 @@
 import BlogFeed from "@/components/BlogFeed";
-import CapabilityMap from "@/components/CapabilityMap";
 import SharePortfolio from "@/components/SharePortfolio";
 import SiteHeader from "@/components/SiteHeader";
 import { data } from "@/lib/content";
@@ -12,10 +11,37 @@ export default function Home() {
   return <>
     <a className="skip-link" href="#main">Skip to main content</a><SiteHeader /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePage) }} />
     <main id="main">
-      <section className="hero section-shell" id="home" aria-labelledby="hero-title">
-        <div className="hero-copy"><p className="eyebrow"><span className="status-dot" /> Aditya Shah · DevOps Engineer · Community Manager · Public Speaker</p><h1 id="hero-title">Technical leadership.<br /><span>Production depth.</span></h1><p className="hero-lede">I lead the people and solve the systems behind reliable WordPress hosting.</p><p className="hero-summary">At WPMU DEV, I manage a distributed support team while staying hands-on as a DevOps engineer and Linux SysAdmin. I work across infrastructure, incidents, security investigations, automation, AI engineering, and the customer experience. Outside work, I have run the WordPress Bhopal community since 2015 and speak at WordCamps and developer events.</p><div className="hero-actions"><a className="button button-primary" href="#impact">See selected impact <Arrow /></a><a className="text-link" href="/speaking/">Invite me to speak <Arrow /></a><a className="text-link" href="/recruiter/">Why hire Aditya <Arrow /></a><SharePortfolio /></div></div>
-        <CapabilityMap />
-        <div className="hero-foot"><p>Based in Bhopal, India <span>·</span> Working with distributed teams</p><a href="#capabilities">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+      <section className="home-hero" id="home" aria-labelledby="hero-title">
+        <div className="hero-stage">
+          <div className="section-shell hero-stage-inner">
+            <div className="stage-copy">
+              <p className="eyebrow stage-location">Bhopal, India</p>
+              <h1 id="hero-title">Aditya <span>Shah<span aria-hidden="true">.</span></span></h1>
+              <p className="stage-lede">I lead hosting support at WPMU&nbsp;DEV and debug WordPress in production.</p>
+              <p className="stage-summary">I’ve organized WordPress Bhopal since 2015 and speak at WordCamps and meetups.</p>
+              <div className="stage-actions">
+                <a className="button stage-primary" href="#impact">Explore my work <Arrow /></a>
+                <a className="text-link stage-secondary" href="/speaking/">Invite me to speak <Arrow /></a>
+              </div>
+            </div>
+          </div>
+
+          <figure className="stage-photo">
+            <picture>
+              <source media="(max-width: 600px)" srcSet="/images/aditya-shah-wordcamp-bhopal-2025.webp" type="image/webp" />
+              <source media="(max-width: 600px)" srcSet="/images/aditya-shah-wordcamp-bhopal-2025.jpg" />
+              <source srcSet="/images/aditya-shah-on-stage.webp" type="image/webp" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/aditya-shah-on-stage.jpg" alt="Aditya Shah smiling at a microphone behind the podium" width={1600} height={1068} fetchPriority="high" />
+            </picture>
+            <figcaption>WordCamp Bhopal · 2025</figcaption>
+          </figure>
+        </div>
+
+        <div className="section-shell stage-utilities">
+          <a className="text-link" href="/recruiter/">Why hire Aditya <Arrow /></a>
+          <SharePortfolio />
+        </div>
       </section>
 
       <section className="proof-strip" aria-label="Career proof points"><div className="section-shell proof-grid">{data.stats.map((stat) => <article key={stat.label}><strong>{stat.value.toLocaleString("en-IN")}{stat.suffix}</strong><h2>{stat.label}</h2><p>{stat.detail}</p></article>)}</div></section>
