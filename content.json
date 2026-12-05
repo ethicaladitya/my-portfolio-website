@@ -390,10 +390,10 @@
     {
       "name": "Making logs easier to investigate.",
       "shortName": "Log Analyzer",
-      "category": "01 / Investigation tooling",
-      "description": "A public log analysis tool for exploring access and error logs during hosting investigations. Built around the practical work of diagnosing a problem.",
-      "url": "https://loganalyzer.theadityashah.com",
-      "label": "Explore Log Analyzer",
+      "category": "Sample report",
+      "description": "A real Log Analyzer report generated from 240 synthetic requests, including a burst of 503 errors.",
+      "url": "/images/log-analyzer-sample.webp",
+      "label": "Enlarge the report preview",
       "tags": [
         "Log analysis",
         "Production debugging"
@@ -401,22 +401,22 @@
       "visual": "logs"
     },
     {
-      "name": "AI-assisted malware triage.",
-      "shortName": "AI Malware Analyzer",
-      "category": "02 / Security workflows",
-      "description": "A public AI-assisted tool for classifying suspicious WordPress files and supporting human malware investigation. AI provides another signal in the review process.",
-      "url": "https://malwareanalyser.theadityashah.com/",
-      "label": "Open AI Malware Analyzer",
+      "name": "WordPress malware cleanup.",
+      "shortName": "WordPress malware cleanup",
+      "category": "Incident response",
+      "description": "The order I follow when recovering a compromised WordPress site, from preserving evidence to checking for reinfection.",
+      "url": "https://adityashah.blog/wordpress-malware-cleanup/",
+      "label": "Read the cleanup write-up",
       "tags": [
         "WordPress security",
-        "Gemini"
+        "Incident response"
       ],
       "visual": "security"
     },
     {
       "name": "Less repetition. More engineering.",
       "shortName": "Hosting Ops Automation",
-      "category": "03 / Operational automation",
+      "category": "Operations write-up",
       "description": "A practical write-up on combining Gemini and Ansible for hosting support operations, turning recurring tasks into repeatable workflows.",
       "url": "https://adityashah.blog/automating-hosting-support-ops-with-gemini-ansible/",
       "label": "Read the automation write-up",
