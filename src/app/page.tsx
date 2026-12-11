@@ -100,7 +100,13 @@ export default function Home() {
             <img src="/images/wordpress-bhopal-community.webp" alt="WordCamp Bhopal attendees gathered for a group portrait outside the venue" width={1280} height={852} loading="lazy" />
             <figcaption>WordCamp Bhopal <a href="https://wpbhopal.org/">Photo via WordPress Bhopal</a></figcaption>
           </figure>
-          <div className="community-grid">{data.community.map((item) => <article key={item.event}><p className="eyebrow">{item.years}</p><h3>{item.event}</h3><strong>{item.role}</strong><p>{item.description}</p></article>)}<article className="community-speaking"><p className="eyebrow">Speaking / WordCamp</p><h3>{data.speaking.headline}</h3><p>{data.speaking.summary}</p><ul className="speaking-events" aria-label="Speaking events">{data.speaking.events.map((event) => <li key={event}>{event}</li>)}</ul><ul className="speaking-topics" aria-label="Speaking topics">{data.speaking.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul><a className="text-link speaking-cta" href="/speaking/">Talks, recordings & speaker kit <Arrow /></a></article><article className="community-open-source"><p className="eyebrow">Open source</p><h3>WP-CLI & WordPress.org</h3><strong>Contributor history</strong><p>Contributions across WP-CLI and the wider WordPress ecosystem.</p></article></div>
+          <div className="community-grid">{data.community.map((item) => <article key={item.event}><p className="eyebrow">{item.years}</p><h3>{item.event}</h3><strong>{item.role}</strong><p>{item.description}</p></article>)}<article className="community-speaking"><p className="eyebrow">Speaking / WordCamp</p><h3>{data.speaking.headline}</h3><p>{data.speaking.summary}</p>
+            <figure style={{ margin: "1.25rem 0" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/devfest-bhopal-opening.webp" alt="Aditya Shah holds a microphone, with his name on the screen behind him and Dhaari to the right." width={1536} height={1024} loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
+              <figcaption>Opening DevFest Bhopal 2026 at Minto Hall, Bhopal.</figcaption>
+            </figure>
+            <ul className="speaking-events" aria-label="Speaking events">{data.speaking.events.map((event) => <li key={event}>{event}</li>)}</ul><ul className="speaking-topics" aria-label="Speaking topics">{data.speaking.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul><a className="text-link speaking-cta" href="/speaking/">Talks, recordings & speaker kit <Arrow /></a></article><article className="community-open-source"><p className="eyebrow">Open source</p><h3>WP-CLI & WordPress.org</h3><strong>Contributor history</strong><p>Contributions across WP-CLI and the wider WordPress ecosystem.</p></article></div>
         </div>
       </div></section>
 
